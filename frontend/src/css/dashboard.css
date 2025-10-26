@@ -1,0 +1,125 @@
+/* Dashboard Enhancements */
+
+/* Remove extra margins from page header */
+.container-fluid {
+  padding-top: 0 !important;
+}
+
+.page-header {
+  margin-top: 0;
+  padding-top: 1rem;
+}
+
+/* Topbar styling */
+.topbar {
+  height: 4.375rem;
+  box-shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15) !important;
+}
+
+/* User dropdown hover effect */
+.dropdown-toggle::after {
+  display: none;
+}
+
+.nav-link:hover {
+  opacity: 0.8;
+}
+
+.border-left-primary {
+  border-left: 0.25rem solid #4e73df !important;
+}
+
+.border-left-success {
+  border-left: 0.25rem solid #1cc88a !important;
+}
+
+.border-left-info {
+  border-left: 0.25rem solid #36b9cc !important;
+}
+
+.border-left-warning {
+  border-left: 0.25rem solid #f6c23e !important;
+}
+
+.text-xs {
+  font-size: 0.7rem;
+}
+
+.icon-circle {
+  height: 2rem;
+  width: 2rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badge-counter {
+  border-radius: 50%;
+  min-width: 1.25rem;
+  height: 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.topbar-divider {
+  width: 0;
+  border-right: 1px solid #e3e6f0;
+  height: calc(4.375rem - 2rem);
+  margin: auto 1rem;
+}
+
+/* Card Hover Effects */
+.card.shadow:hover {
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Progress Bar Styling */
+.progress {
+  border-radius: 0.35rem;
+}
+
+.progress-bar {
+  border-radius: 0.35rem;
+}
+
+/* Animation for cards */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+/* Notification dropdown styles */
+.dropdown-menu {
+  font-size: 0.875rem;
+  border: 0;
+  box-shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15);
+}
+
+.dropdown-item {
+  padding: 0.75rem 1rem;
+}
+
+.dropdown-item:hover {
+  background-color: #f8f9fc;
+}
+
+/* Sticky header */
+.sticky-top {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+}

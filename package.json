@@ -1,0 +1,9 @@
+{
+  "name": "documed-monorepo-helper",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix frontend start",
+    "install": "npm --prefix frontend install",
+    "build:frontend": "npm --prefix frontend run build"
+  }
+}

@@ -1,0 +1,57 @@
+/* Reset body background and font */
+body {
+  margin: 0;
+  font-family: 'Nunito', sans-serif;
+  background-color: #f8f9fc;
+}
+
+/* --- DocuMed Custom Colors to match the green UI --- */
+
+/* Sidebar Active Link/Background Color (If you want the sidebar green too) */
+/* If you are using a separate Sidebar component, apply this color there: */
+/* .sidebar-bg { background-color: #28a745 !important; } */
+
+/* Success Alert Banner (Patient Data Updated) */
+.custom-green-alert {
+    background-color: #d4edda; /* Lightest green for the background */
+    border-color: #c3e6cb; /* Slightly darker green border */
+    color: #155724; /* Dark green text */
+    /* Remove default close button styling if it conflicts */
+}
+.custom-green-alert .btn-close {
+    color: #155724; /* Ensure close button color is visible */
+    /* Use filter to change the icon color if necessary */
+    filter: brightness(0.5); 
+}
+
+/* Table Header (White background with light border, or use table-light) */
+.custom-table-header {
+    background-color: white; 
+    /* Optionally add border or shadow if needed */
+}
+
+/* Edit Button (Vibrant Green) */
+.custom-edit-btn {
+    background-color: #28a745 !important; /* Specific green from the UI */
+    border-color: #28a745 !important;
+    color: white !important;
+}
+
+/* View Button (Cyan/Light Blue) */
+.custom-view-btn {
+    background-color: #17a2b8 !important; /* Specific cyan/info blue */
+    border-color: #17a2b8 !important;
+    color: white !important;
+}
+
+/* Table Text Colors (To match the font/color from the reference) */
+.table th, .table td {
+    color: #495057; /* A medium gray for text */
+}
+
+/* Page Title Plus Icon (The '+' in the title bar) */
+.add-record-icon {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #6c757d !important; /* A light gray/darker color for the plus */
+}

@@ -1,0 +1,26 @@
+/* Sidebar gradient override */
+.bg-gradient-primary {
+  background: linear-gradient(180deg, #2b6cb0 0%, #2c5282 100%) !important; /* subtle blue gradient */
+}
+
+/* Primary colors */
+.text-primary, .text-primary a {
+  color: #2b6cb0 !important; /* matches the gradient start */
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #2b6cb0;
+  border-color: #2b6cb0;
+}
+
+.btn-primary:hover {
+  background-color: #2c5282;
+  border-color: #2c5282;
+}
+
+/* Topbar */
+.topbar {
+  background-color: #ebf2fb; /* light, soft blue */
+  border-bottom: 1px solid #c2d1e8; /* subtle border */
+}
